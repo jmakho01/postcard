@@ -1,4 +1,4 @@
-name: start-pipleline
+name: start-pipeline
 
 on:
     push:
